@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle, #020024, #090979, #000);
+    color: white;
+    height: 100vh;
+}
+
+/* Fireworks Canvas */
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+/* Main Invitation Card */
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0,0,0,0.65);
+    padding: 35px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(255,255,255,0.25);
+    width: 90%;
+    max-width: 420px;
+}
+
+/* Golden Image Frame */
+.photo-frame {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(
+        45deg,
+        #ffd700,
+        #ffb300,
+        #fff5b7,
+        #ffb300,
+        #ffd700
+    );
+    box-shadow:
+        0 0 20px rgba(255, 215, 0, 0.8),
+        0 0 40px rgba(255, 215, 0, 0.5);
+    margin: 0 auto 18px;
+    animation: glow 2.5s infinite alternate;
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #111;
+}
+
+/* Glow Animation */
+@keyframes glow {
+    0% {
+        box-shadow:
+            0 0 15px rgba(255, 215, 0, 0.6),
+            0 0 30px rgba(255, 215, 0, 0.4);
+    }
+    100% {
+        box-shadow:
+            0 0 30px rgba(255, 215, 0, 1),
+            0 0 60px rgba(255, 215, 0, 0.8);
+    }
+}
+
+h1 {
+    font-size: 2.2rem;
+    color: #ffdd00;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+}
+
+.details p {
+    font-size: 1.05rem;
+    margin: 8px 0;
+}
+
+.host {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #00ffcc;
+}
